@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website</title>
+  <style>
+    body {
+      background-image: url('pexels-binyaminmellish-106399.jpg');
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-size: 100% 100%;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    nav {
+      margin: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 10px 15px;
+      margin: 5px;
+      border-radius: 8px;
+    }
+
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.3);
+      color: black;
+    }
+
+
+    .content {
+      display: none;
+      margin: 20px;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 10px;
+      max-width: 500px;
+    }
+
+    .content:target {
+      display: block;
+    }
+
+    #about {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#address">Address</a>
+  </nav>
+
+  <div id="about" class="content">
+    <h2>About Us</h2>
+    <p>This is a simple website created as a demo.</p>
+  </div>
+
+  <div id="contact" class="content">
+    <h2>Contact</h2>
+    <p>You can contact us at <strong>xyz@example.com</strong> or call <strong>123456789</strong>.</p>
+  </div>
+
+  <div id="address" class="content">
+    <h2>Address</h2>
+    <p>123,hyderbad<br>
+    hyderbad,india</p>
+  </div>
+
+</body>
+</html>
